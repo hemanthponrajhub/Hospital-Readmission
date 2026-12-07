@@ -8,6 +8,10 @@ Which diabetes patients return to the hospital within 30 days, and are the reaso
 
 [Diabetes 130-US Hospitals for Years 1999-2008](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008), UCI Machine Learning Repository. 101,766 hospital visits, 50 columns.
 
+The data is not stored in this repository. Download it here: https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008
+
+Unzip it and you will get `diabetic_data.csv` and `IDS_mapping.csv`.
+
 ## Method
 
 1. **Cleaning:** kept each patient's first visit, and removed patients who died or went to hospice (69,970 patients, 8.97% returned within 30 days).
@@ -48,18 +52,22 @@ Every step that learns from the data is fit on the training data only.
 
 ## How to run
 
+1. Download the data from the link above.
+2. Next to the notebook, make a folder called `data`, and inside it a folder called `raw`.
+3. Put `diabetic_data.csv` and `IDS_mapping.csv` inside `data/raw/`.
+4. Install the packages and open the notebook:
+
 ```bash
 pip install -r requirements.txt
 jupyter notebook hospital_readmission.ipynb
 ```
 
-Put the data in `data/raw/` first, then run all cells from top to bottom. The full run takes about 1 to 2 minutes.
+5. Run all cells from top to bottom. The full run takes about 1 to 2 minutes.
 
 ## Files
 
 - `hospital_readmission.ipynb`: the full project, with outputs
 - `requirements.txt`: Python packages
-- `data/raw/README.md`: how to get the data
 
 ## Reference
 
