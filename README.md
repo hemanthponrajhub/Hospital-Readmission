@@ -8,8 +8,6 @@ Which diabetes patients return to the hospital within 30 days, and are the reaso
 
 [Diabetes 130-US Hospitals for Years 1999-2008](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008), UCI Machine Learning Repository. 101,766 hospital visits, 50 columns.
 
-See [data/raw/README.md](data/raw/README.md) for how to download the data.
-
 ## Method
 
 1. **Cleaning:** kept each patient's first visit, and removed patients who died or went to hospice (69,970 patients, 8.97% returned within 30 days).
